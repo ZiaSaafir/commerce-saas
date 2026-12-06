@@ -3,7 +3,7 @@ from tenants.models import Tenant
 
 
 class TenantMiddleware:
-    PLATFORM_EXEMPT_PREFIXES = ("/admin/", "/api/v1/platform/")
+    PLATFORM_EXEMPT_PREFIXES = ("/admin/", "/api/v1/platform/",'/media/')
 
     def __init__(self, get_response):
         self.get_response = get_response
