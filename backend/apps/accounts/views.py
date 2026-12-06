@@ -1,3 +1,6 @@
-from django.shortcuts import render
+from rest_framework_simplejwt.views import TokenObtainPairView
+from .serializers import TenantTokenObtainPairSerializer
 
-# Create your views here.
+
+class TenantLoginView(TokenObtainPairView):
+    serializer_class = TenantTokenObtainPairSerializer
